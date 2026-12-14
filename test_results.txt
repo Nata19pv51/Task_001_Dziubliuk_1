@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Disk (D)\Neoversity\Autonomous_Agent_Design\Task_001_Dziubliuk_5\analyst_env\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Disk (D)\Neoversity\Autonomous_Agent_Design\Task_001_Dziubliuk_5
+plugins: anyio-4.16.0, langsmith-0.16.12, platformdirs-4.14.10
+collecting ... collected 12 items
+
+test_agent.py::test_weather_invalid_date PASSED                          [  8%]
+test_agent.py::test_currency_negative_amount PASSED                      [ 16%]
+test_agent.py::test_currency_invalid_iso_code PASSED                     [ 25%]
+test_agent.py::test_attraction_invalid_category PASSED                   [ 33%]
+test_agent.py::test_budget_negative_item_cost PASSED                     [ 41%]
+test_agent.py::test_distance_same_cities_rejected PASSED                 [ 50%]
+test_agent.py::test_booking_excessive_amount_rejected PASSED             [ 58%]
+test_agent.py::test_city_name_digits[<lambda>0] PASSED                   [ 66%]
+test_agent.py::test_city_name_digits[<lambda>1] PASSED                   [ 75%]
+test_agent.py::test_city_name_digits[<lambda>2] PASSED                   [ 83%]
+test_agent.py::test_travel_tools_execution PASSED                        [ 91%]
+test_agent.py::test_react_loop_execution PASSED                          [100%]
+
+============================= 12 passed in 2.36s ==============================
